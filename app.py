@@ -328,10 +328,6 @@ except Exception as e:
 # IMAGE UPLOAD
 # --------------------------------------------------
 
-uploaded_file = st.file_uploader(
-    "Upload an e-waste image",
-    type=["jpg", "jpeg", "png"]
-)
 
 input_method = st.radio(
     "Select Image Input Method",
