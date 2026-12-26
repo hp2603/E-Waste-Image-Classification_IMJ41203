@@ -336,17 +336,21 @@ uploaded_file = st.file_uploader(
 input_method = st.radio(
     "Select Image Input Method",
     ["Upload Image", "Camera Capture"],
-    horizontal=True
+    horizontal=True,
+    key="input_method"
 )
 
 if input_method == "Upload Image":
     uploaded_file = st.file_uploader(
         "Upload an e-waste image",
-        type=["jpg", "jpeg", "png"]
+        type=["jpg", "jpeg", "png"],
+        key="image_uploader"
     )
+
 else:
     uploaded_file = st.camera_input(
-        "Capture an e-waste image"
+        "Capture an e-waste image",
+        key="camera_capture"
     )
 
 
